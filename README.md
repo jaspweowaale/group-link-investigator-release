@@ -65,7 +65,7 @@ data.
 
 ## License
 
-MIT — see `LICENSE`.
+Binary distribution. Source code for this project is not publicly available.
 
 ## Support development
 
