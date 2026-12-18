@@ -1,6 +1,6 @@
 # Group & Link Investigator for Facebook
 
-**Public Beta — v0.7.6**
+**v0.7.7**
 
 A local Windows desktop tool for investigating possible scam/fraud
 networks on Facebook: it maps relationships between public groups and
@@ -48,7 +48,14 @@ Get-FileHash GroupLinkInvestigator-vX.Y.Z-win64.zip -Algorithm SHA256
 
 Compare against `SHA256SUMS.txt` in the release.
 
-## Known limitations (public beta)
+## Checking for updates
+
+Both the desktop app (header) and the browser extension (popup) have a
+**Check for Updates** link. It only runs when you click it — never on
+launch, never in the background — and only ever asks GitHub for this
+project's latest release number. See `PRIVACY.md`.
+
+## Known limitations
 
 - The live activity status line can occasionally get stuck showing an
   in-progress stage (the "spinner issue") if the browser extension's
@@ -65,7 +72,7 @@ data.
 
 ## License
 
-Binary distribution. Source code for this project is not publicly available.
+MIT — see `LICENSE`.
 
 ## Support development
 

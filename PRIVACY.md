@@ -16,6 +16,11 @@ machine, in a project you create and name yourself.
   a target you selected) — nothing is collected in the background.
 - You control retention entirely: **Reset** inside a project erases all
   records while keeping the project file; **Delete** removes the file.
+- The only outbound network request either side ever makes to a server
+  Holistic Data doesn't control is **Check for Updates**, in the desktop
+  app's header and the browser extension's popup — and only when you
+  click it. It asks GitHub for this project's latest release number;
+  nothing else is sent or read.
 
 ## What this tool collects
 
